@@ -172,3 +172,7 @@ Trabzon, Of'ta yaşayan, teknik sistemler ve yazılım tasarımı zanaatında us
 
 ## 🛡️ Lisans
 Bu proje, bilginin özgürce paylaşılmasını desteklemek amacıyla [MIT Lisansı](LICENSE) altında lisanslanmıştır. Kaynak göstererek dilediğiniz gibi kullanabilir, değiştirebilir ve dağıtabilirsiniz.
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
