@@ -173,10 +173,12 @@ Trabzon, Of'ta yaşayan, teknik sistemler ve yazılım tasarımı zanaatında us
 ## 🛡️ Lisans
 Bu proje, bilginin özgürce paylaşılmasını desteklemek amacıyla [MIT Lisansı](LICENSE) altında lisanslanmıştır. Kaynak göstererek dilediğiniz gibi kullanabilir, değiştirebilir ve dağıtabilirsiniz.
 
+---
+
 <!-- ARAT-DYNAMICS-BRAND -->
 <p align="center">
   <a href="https://github.com/ARAT-DYNAMICS">
-    <img src="https://img.shields.io/badge/ARAT_DYNAMICS-SOFTWARE%20%26%20OPEN%20SOURCE-111827?style=for-the-badge" alt="Software & Open Source" />
+    <img src="https://img.shields.io/badge/ARAT_DYNAMICS-SOFTWARE%20%26%20OPEN%20SOURCE-111827?style=for-the-badge" alt="Arat Dynamics" />
   </a>
 </p>
 
